@@ -2,3 +2,6 @@
     remote = dagshub
 ['remote "dagshub"']
     url = https://dagshub.com/invalidunk/sentiment-dvc-data.dvc
+    auth = basic
+    user = invalidunk
+    password = 70d2b7c7b968c01abb45c0b72822c72fc5e96881
